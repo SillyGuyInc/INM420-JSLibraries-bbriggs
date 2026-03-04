@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WanderScape Travel</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- Glide CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.min.css">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./static/style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌍 WanderScape</h1>
+  <p>Your next adventure starts here</p>
+</header>
+
+<!-- HERO SLIDER -->
+<section class="section">
+  <div class="glide">
+    <div class="glide__track" data-glide-el="track">
+      <ul class="glide__slides">
+        <li class="glide__slide">
+         <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Beach">
+        </li>
+        <li class="glide__slide">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80" alt="Mountains">
+        </li>
+        <li class="glide__slide">
+          <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=1200&q=80" alt="City">
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" data-aos="fade-up">
+  <h2>Why Travel With Us?</h2>
+  <p>
+    WanderScape helps you explore the world with curated travel packages,
+    affordable pricing, and unforgettable experiences.
+  </p>
+</section>
+
+<!-- CHART -->
+<section class="section" data-aos="fade-right">
+  <h2>Popular Destinations 2025</h2>
+  <canvas id="travelChart"></canvas>
+</section>
+
+<!-- MAP -->
+<section class="section" data-aos="fade-left">
+  <h2>Explore Our Destinations</h2>
+  <div id="map"></div>
+</section>
+
+<!-- Glide JS -->
+<script src="https://cdn.jsdelivr.net/npm/@glidejs/glide"></script>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<!-- Custom JS -->
+<script src="./static/script.js"></script>
+
+</body>
+</html>
